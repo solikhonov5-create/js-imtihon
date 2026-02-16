@@ -1,0 +1,504 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1470px;
+    margin: auto;
+    width: 100%;
+}
+
+.edu {
+    display: flex;
+   
+}
+.bar {
+    width: 253px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.bar--titles {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.bar--titles i {
+    font-size: 20px;
+    color: #01406d;
+}
+.bar--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #01406d;
+}
+
+.edu__bar--bars {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.edu__bars--bar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 170px;
+    height: 60px;
+    background-color: #ffff;
+    border: none;
+    border-radius: 10px;
+    justify-content: center;
+    color: #848484;
+}
+
+.edu__bar--seting {
+    display: none;
+}
+
+.edu__bars--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.edu__bars--bar:hover {
+    background-color: #01406d;
+    transition: 0.7s;
+    transform: scale(1.1);
+    color: #ffff;
+}
+/* ///////////////////// */
+.comunity {
+    margin-top: 40px;
+    border-radius: 15px;
+    width: 200px;
+    height: 250px;
+    background-color: #f4f4f4;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comunity__texts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.comunity__texts--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.comunity__texts--text {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+/* //////////////////////// */
+.comunity__texts--btn {
+    cursor: pointer;
+    position: relative;
+    padding: 10px 24px;
+    font-size: 18px;
+    color: #01406d;
+    border: 2px solid #01406d;
+    border-radius: 34px;
+    background-color: transparent;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+    overflow: hidden;
+}
+
+.comunity__texts--btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 50px;
+    height: 50px;
+    border-radius: inherit;
+    scale: 0;
+    z-index: -1;
+    background-color: #01406d;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.comunity__texts--btn:hover::before {
+    scale: 3;
+}
+
+.comunity__texts--btn:hover {
+    color: #212121;
+    scale: 1.1;
+    box-shadow: 0 0px 20px rgba(193, 163, 98, 0.4);
+}
+
+.comunity__texts--btn:active {
+    scale: 1;
+}
+
+/* ///////////////// */
+
+/* /////////////////*/
+
+.dashbo {
+    width: 100%;
+    width: 750px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.dashbo__icons {
+    display: flex;
+}
+
+.dashbo__navigation {
+    display: flex;
+    align-items: center;
+    gap: 500px;
+}
+
+.dashbo__navigation--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+/* ///////////////////// */
+
+/* /////////////////n */
+
+.dashbo__cards {
+    display: flex;
+    gap: 40px;
+}
+
+.dashbo__section--cards {
+    padding-top: 70px;
+    display: flex;
+    gap: 40px;
+}
+
+.dashbo__section--card {
+    width: 215px;
+    height: 250px;
+    border-radius: 10px;
+    background-color: #f4f4f4;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+.dashbo__section--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.dashbo__section--text {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.dashbo__section--clin {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.dashbo__section--card:hover {
+    background-color: #01406d;
+    transition: 0.5s;
+}
+
+.dashbo__card--img img {
+    width: 195px;
+}
+.dashbo__lists {
+    padding-top: 40px;
+    display: flex;
+    gap: 50px;
+}
+.dashbo__lists--card {
+    width: 330px;
+    height: 380px;
+    background-color: #848484;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    border-radius: 20px;
+    padding-top: 10px;
+}
+
+.dashbo__lists--btn {
+    width: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.dashbo__texts--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.dashbo__texts--text {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #848484;
+    text-align: center;
+}
+
+.dashbo__lists--btn:hover {
+    background-color: #01406d;
+    transition: 0.6s;
+}
+
+.exam {
+    margin-top: 30px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.exam__section {
+    display: flex;
+    justify-content: space-around;
+}
+
+.exam__section--card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.exam__section--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.exam__section--data {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #848484;
+}
+
+.calendar {
+    width: 100%;
+    background-color: #f4f4f4;
+    width: 430px;
+    height: 990px;
+    margin: auto;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+        rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.calendar__section--img img {
+    width: 400px;
+    margin: auto;
+}
+
+.assignment {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.assignment__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.assignment__title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000;
+}
+
+.assignment__cards--card {
+    background-color: #ffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.assignment__cards--card:hover {
+    background-color: #01406d;
+    transition: 0.7s;
+    transform: scale(1.05);
+}
+
+.assignment__card--texts {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.assignment__card--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.assignment__card--time {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #848484;
+}
+.assignment__card--btn {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 10px;
+    background-color: #26bf0d;
+    color: #ffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.assignment__card--btn:hover {
+    background-color: #000;
+    transition: 0.7s;
+    color: #26bf0d;
+}
+
+.material__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.material__cards--card {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px;
+    justify-content: space-around;
+    border-radius: 10px;
+}
+
+.material__card--title {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1a1a1a;
+}
+
+.material__card--text {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #000;
+}
+
+.material__cards--card:hover {
+    background-color: #01406d;
+    transition: 0.7s;
+    cursor: pointer;
+    transform: scale(1.05);
+}
